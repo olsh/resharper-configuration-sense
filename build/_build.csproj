@@ -14,7 +14,7 @@
     <!-- Nuke 10 is the first version that can parse .slnx solutions, and it targets net10.0 -->
     <PackageReference Include="Nuke.Common" Version="10.1.0" />
     <!-- Nuke brings NuGet.Frameworks 6.x, while the .NET 10 SDK targets require 7.9.0.0 to evaluate projects -->
-    <PackageReference Include="NuGet.Frameworks" Version="7.9.0" />
+    <PackageReference Include="NuGet.Frameworks" Version="8.0.0" />
   </ItemGroup>
 
   <ItemGroup>
